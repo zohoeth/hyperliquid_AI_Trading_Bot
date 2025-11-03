@@ -16,6 +16,8 @@ Automated trading bot powered by AI agents (DeepSeek) for cryptocurrency trading
 
 ### 1. Installation
 
+#### Linux / macOS
+
 ```bash
 # Clone repository
 git clone <your-repo-url>
@@ -29,7 +31,24 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
+#### Windows
+
+```cmd
+# Clone repository
+git clone <your-repo-url>
+cd ai_trading
+
+# Create virtual environment
+python -m venv venv
+venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
 ### 2. Configuration
+
+#### Linux / macOS
 
 ```bash
 # Copy example configuration
@@ -37,6 +56,16 @@ cp .env.example .env
 
 # Edit configuration
 nano .env
+```
+
+#### Windows
+
+```cmd
+# Copy example configuration
+copy .env.example .env
+
+# Edit configuration
+notepad .env
 ```
 
 Required parameters:
@@ -80,9 +109,21 @@ TELEGRAM_CHAT_ID=<your chat ID>
 
 ### 5. Launch
 
+#### Linux / macOS
+
 ```bash
 # Activate environment (auto-activates venv)
 source activate.sh
+
+# Run the bot
+python run_trading_system.py
+```
+
+#### Windows
+
+```cmd
+# Activate virtual environment
+venv\Scripts\activate
 
 # Run the bot
 python run_trading_system.py
